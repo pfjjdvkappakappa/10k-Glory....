@@ -1,0 +1,25 @@
+{
+  "admin": {
+    "password": "pbkdf2_sha256$260000$9a524cd4443dd1d7992d1f8d93134b4b$4417c922ff0b461dc01bff3901a7360416ea1d38071fc475d0f1fd8fee7104bd",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1797912055.7554207
+  },
+  "36333": {
+    "password": "pbkdf2_sha256$260000$63573126ccbe261e618d7afa07ff0009$6e103848db968735d0b6de87d15a64587663dec2807786c5c8f07ea021c444ca",
+    "is_admin": false,
+    "credits": 16,
+    "guilds": [
+      {
+        "guild_id": "3107757195",
+        "clan_id": "3107757195",
+        "launch_id": "3107757195_1797912066551_7ed8",
+        "count": 4,
+        "region": "BD",
+        "at": 1797912066.5515037
+      }
+    ],
+    "created": 1797912056.061874
+  }
+}
